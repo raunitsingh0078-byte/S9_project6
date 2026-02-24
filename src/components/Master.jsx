@@ -8,8 +8,11 @@ function Master() {
     const [message, setMessage] = useState("");
 
 
-    const handleBtnclick = () => {       
-            navigate("/home", { state: { course: message } });        
+    const handleBtnclick = () => {   
+        if(message == "home")    
+            navigate("/home", { state: { course: message } });   
+        else
+            navigate("/contact", { state: { course: message } });       
     };
 
     return (
